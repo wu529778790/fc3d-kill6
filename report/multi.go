@@ -369,7 +369,7 @@ func numPane(nv *NumView) string {
 		m.Window, m.KillAN, killBRegionLabel(m),
 		m.LatestIssue, m.LatestDate,
 		m.Total, m.AllPct, m.KillAN, killBRegionLabel(m), m.RecentAllPct, m.BaseAll,
-		m.NextIssue, m.Strategy, m.Window,
+		nv.NextIssue, m.Strategy, m.Window,
 		m.KillAN, strings.Join(killANums, ""), killBHTML,
 		m.APct, m.BaseA, bpctNote, m.AllPct, m.BaseAll,
 		hotSB.String(), coldSB.String(), missSB.String(),

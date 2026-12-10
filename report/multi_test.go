@@ -25,6 +25,9 @@ func TestGenerateHTMLWithMulti(t *testing.T) {
 			t.Errorf("缺少 %s 选中态 CSS", g)
 		}
 	}
+	if !strings.Contains(html, `下期参考 · 第 26110 期`) {
+		t.Error("号码型彩种未输出下一期期号")
+	}
 	if strings.Contains(html, "{{") {
 		t.Error("模板占位符泄漏")
 	}
